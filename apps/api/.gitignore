@@ -1,0 +1,14 @@
+
+# NestJS Observe key pair
+.env
+# Node dependencies
+node_modules/
+
+# Build output
+dist/
+*.tsbuildinfo
+
+# Environment secrets
+.env
+.env.*
+!.env.example
